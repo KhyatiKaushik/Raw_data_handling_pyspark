@@ -1,6 +1,7 @@
 # Raw_data_handling_pyspark
 🎯 Key Sections:
-Project Overview
+
+Project Overview:
  Clear description of the data consistency challenges
  Feature highlights and capabilities
  Use case scenarios
